@@ -1,6 +1,6 @@
 # First-generation Apple Vision Pro Developer Strap: Thunderbolt IP case study
 
-**This experiment used the original, first-generation Apple Vision Pro Developer Strap, not the second-generation strap.** Accessory generation was identified by its owner. It exposed a working Thunderbolt IP link on a non-jailbroken Vision Pro running visionOS 26.5. Safari received a 128 MiB test payload at approximately **9.10 Gbps** in one short network test.
+**This experiment used the original, first-generation Apple Vision Pro Developer Strap, not the second-generation strap.** Accessory generation was identified by its owner. It exposed a working Thunderbolt IP link on a non-jailbroken M2 Vision Pro running visionOS 26.5. Safari received a 128 MiB test payload at approximately **9.10 Gbps** in one short network test.
 
 This repository documents the experiment and provides the tools to reproduce it. The connection was already available: no firmware modification, driver patch, or system-level unlock was applied.
 

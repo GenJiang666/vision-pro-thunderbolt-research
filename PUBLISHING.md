@@ -8,7 +8,7 @@ Suggested name: `vision-pro-thunderbolt-research`
 
 Suggested description:
 
-> Original first-generation Apple Vision Pro Developer Strap: Thunderbolt IP on stock visionOS, measured results, reproducible tools, and a Mac folder-sharing utility.
+> First-generation Apple Vision Pro Developer Strap: Thunderbolt IP transfers tested on an M2 Vision Pro with stock visionOS, plus measurements, reproducible tools, and a Mac folder-sharing utility.
 
 Suggested topics: `vision-pro`, `visionos`, `thunderbolt`, `networking`, `file-transfer`, `macos`, `python`, `swiftui`.
 
@@ -38,7 +38,7 @@ Alternatively, create a repository in GitHub's web interface and upload the file
 1. Replace `YOUR-HANDLE` and the repository name in [the X drafts](social/X_POSTS.md), [the launch copy](social/LAUNCH_COPY.md), and `social/x-posts.json` with the published URL.
 2. Use the recommended single post or the numbered thread. Each X draft fits the standard 280-character limit with URLs counted as 23 characters. Re-run the validator if you edit the wording. See X's [post limits](https://help.x.com/en/using-x/how-to-post) and [link-length rule](https://help.x.com/en/using-x/how-to-post-a-link).
 3. Attach [the results card](assets/results-card.png). It is a summary graphic, not a screenshot or additional measurement. Use the supplied alt text in the social copy.
-4. Keep the qualifiers near the numbers: the stock-device 9.1 Gbps figure is a short receive-and-discard test; the long stock-device transfer is 342 MB/s based on server timing. The verified 1,065 MB/s SSH write belongs to a separate, already-jailbroken headset.
+4. Keep the qualifiers near the numbers: the stock-device 9.1 Gbps figure is a short receive-and-discard test; the long stock-device transfer is 342 MB/s based on server timing.
 
 For independent reports, link the [replication template](docs/REPLICATION_TEMPLATE.md). Capture the exact hardware, cable, OS build, route, payload, timing boundary, and verification method.
 

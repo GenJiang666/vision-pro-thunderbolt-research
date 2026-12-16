@@ -57,7 +57,7 @@
     "15 CSV rates recomputed",
     "stock event values agree with measurement rows",
     "relative Markdown links resolve",
-    "all 10 X drafts fit standard 280-character limit",
+    "all 9 X drafts fit standard 280-character limit",
     "allowlisted source files scanned against private values"
   ],
   "ssh_harness_note": "Parameterized publication adaptation; SSH comparison modes were not rerun against a physical headset during packaging.",

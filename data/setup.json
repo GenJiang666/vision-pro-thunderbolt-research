@@ -12,7 +12,9 @@
     "visionOS": "26.5",
     "build": "23O471",
     "jailbreak_state": "reported stock by the owner; no SSH or root used in this test",
-    "developer_mode": "enabled; normal development service used to open Safari"
+    "developer_mode": "enabled; normal development service used to open Safari",
+    "chip": "Apple M2",
+    "chip_identification": "owner-confirmed during publication editing"
   },
   "ssh_device": {
     "model": "RealityDevice14,1",

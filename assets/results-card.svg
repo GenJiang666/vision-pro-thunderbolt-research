@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
   <title id="title">Original first-generation Apple Vision Pro Developer Strap: Thunderbolt IP</title>
-  <desc id="desc">The original first-generation Apple Vision Pro Developer Strap, not Gen 2; generation owner-identified. Stock visionOS 26.5. Short Safari receive-and-discard test: 128 MiB in 0.118 seconds, 9.1 Gbps, no disk writes. Long HTTP send: 75.38 GB in 220.1 seconds, 342 MB/s, server timing only. No firmware patch applied.</desc>
+  <desc id="desc">The original first-generation Apple Vision Pro Developer Strap, not Gen 2; generation owner-identified. M2 Vision Pro running stock visionOS 26.5. Short Safari receive-and-discard test: 128 MiB in 0.118 seconds, 9.1 Gbps, no disk writes. Long HTTP send: 75.38 GB in 220.1 seconds, 342 MB/s, server timing only. No firmware patch applied.</desc>
   <rect width="1600" height="900" fill="#0c1220"/>
   <rect x="64" y="64" width="10" height="98" rx="5" fill="#7ee2b8"/>
   <g font-family="-apple-system, BlinkMacSystemFont, Arial, sans-serif">
     <text x="100" y="95" font-size="23" letter-spacing="3" fill="#7ee2b8">ORIGINAL DEVELOPER STRAP • NOT GEN 2</text>
     <text x="100" y="157" font-size="50" font-weight="700" fill="#f3f6fc">First-generation Apple Vision Pro Developer Strap</text>
-    <text x="100" y="205" font-size="27" fill="#b5c4d9">Thunderbolt IP • Stock visionOS 26.5 • Accessory generation owner-identified</text>
+    <text x="100" y="205" font-size="26" fill="#b5c4d9">Thunderbolt IP • M2 Vision Pro • Stock visionOS 26.5 • Strap generation owner-identified</text>
     <rect x="64" y="260" width="714" height="390" rx="24" fill="#162336" stroke="#2d4a5d"/>
     <rect x="802" y="260" width="734" height="390" rx="24" fill="#162336" stroke="#2d4a5d"/>
     <text x="100" y="311" font-size="22" letter-spacing="2" fill="#96b0c7">SHORT BROWSER RECEIVE TEST</text>

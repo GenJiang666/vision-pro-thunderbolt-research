@@ -44,7 +44,7 @@ The source media and its identifying filename/digest are not included in the pub
 
 ## 6. Test a separate stock device
 
-The owner connected a different Vision Pro using the same reported first-generation strap. Normal development services queried **visionOS 26.5, build 23O471**, on `RealityDevice14,1`. The owner reported it as non-jailbroken. Developer Mode was enabled.
+The owner connected a different Vision Pro using the same reported first-generation strap. Normal development services queried **visionOS 26.5, build 23O471**, on `RealityDevice14,1`. The owner reported it as non-jailbroken and confirmed that the tested headset was the M2 model. Developer Mode was enabled.
 
 Before any device-side modification, the Mac again showed:
 
