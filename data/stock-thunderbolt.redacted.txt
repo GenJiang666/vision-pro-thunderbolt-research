@@ -1,0 +1,50 @@
+# Excerpt of recorded system_profiler output. Unique identifiers removed.
+Thunderbolt/USB4:
+
+    Thunderbolt/USB4 Bus 2:
+
+      Vendor Name: Apple Inc.
+      Device Name: MacBook Pro
+      Route String: 0
+      Port:
+          Status: Device connected
+          Link Status: 0x2
+          Speed: 20 Gb/s
+          Receptacle: 3
+          Micro Firmware Version: 0.0.0
+
+        Apple Vision Pro:
+
+          Vendor Name: Apple Inc.
+          Device Name: RealityDevice14,1
+          Device ID: 0xA
+          Vendor ID: 0x0A27
+          Services:
+            Internet Protocol:
+              Protocol ID: 1
+              Protocol Version: 1
+              Protocol Revision: 1
+
+    Thunderbolt/USB4 Bus 1:
+
+      Vendor Name: Apple Inc.
+      Device Name: MacBook Pro
+      Route String: 0
+      Port:
+          Status: No device connected
+          Link Status: 0x100
+          Speed: Up to 40 Gb/s
+          Receptacle: 2
+
+    Thunderbolt/USB4 Bus 0:
+
+      Vendor Name: Apple Inc.
+      Device Name: MacBook Pro
+      Route String: 0
+      Port:
+          Status: No device connected
+          Link Status: 0x100
+          Speed: Up to 40 Gb/s
+          Receptacle: 1
+          Micro Firmware Version: 0.0.0
+

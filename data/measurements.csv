@@ -1,0 +1,16 @@
+id,environment,method,bytes,seconds,MB_per_second,Gbps,measurement_boundary,provenance
+wifi_tcp_memory,jailbroken_1.0,TCP/nc to memory,134217728,3.65093666699249,36.762546229,0.294100370,"sender wall clock, receiver byte count",session_transcription
+usb_tcp_memory,jailbroken_1.0,USB NCM TCP/nc to memory,134217728,3.6248778750014,37.026827559,0.296214620,"sender wall clock, receiver byte count",session_transcription
+tb_tcp_memory,jailbroken_1.0,Thunderbolt TCP/nc to memory,536870912,2.95689550001407,181.565737442,1.452525900,"sender wall clock, receiver byte count",session_transcription
+wifi_ssh_memory,jailbroken_1.0,default SSH to /dev/null,134217728,4.27033112500794,31.430285866,0.251442287,sender wall clock,session_transcription
+tb_ssh_memory,jailbroken_1.0,default SSH to /dev/null,536870912,2.01615545799723,266.284482117,2.130275857,sender wall clock,session_transcription
+tb_ssh_aes_memory,jailbroken_1.0,AES-128-GCM SSH to /dev/null,536870912,0.632067541999277,849.388516774,6.795108134,sender wall clock,session_transcription
+wifi_sftp_file,jailbroken_1.0,default scp/SFTP file,536870912,18.3705678340048,29.224513736,0.233796110,sender wall clock; SHA-256 checked separately,session_transcription
+tb_sftp_default,jailbroken_1.0,default scp/SFTP file,1073741824,5.62271154200425,190.965127053,1.527721016,sender wall clock; SHA-256 checked separately,session_transcription
+tb_sftp_aes_32K,jailbroken_1.0,"AES-128-GCM SFTP, 32 KiB buffer",1073741824,3.57596349998494,300.266438403,2.402131507,sender wall clock; SHA-256 checked separately,session_transcription
+tb_sftp_aes_128K,jailbroken_1.0,"AES-128-GCM SFTP, 128 KiB buffer",1073741824,3.74435912497574,286.762510796,2.294100086,sender wall clock; SHA-256 checked separately,session_transcription
+tb_scp_legacy_aes,jailbroken_1.0,AES-128-GCM legacy SCP,1073741824,3.45981966602267,310.346182070,2.482769457,sender wall clock; SHA-256 checked separately,session_transcription
+tb_ssh_fsync_sample,jailbroken_1.0,AES-128-GCM SSH file + fsync,1073741824,1.18217462502071,908.276832605,7.266214661,sender wall clock; SHA-256 checked separately,session_transcription
+tb_ssh_full_file,jailbroken_1.0,AES-128-GCM SSH complete file + fsync,75382043510,70.7763,1065.074657901,8.520597263,receiver dd elapsed; SHA-256 checked separately,session_transcription
+stock_browser_128MiB,stock_26.5,Safari HTTP receive-and-discard,134217728,0.118000000000004,1137.438372881,9.099506983,browser performance.now; no disk writes,redacted_event_log
+stock_http_full_file,stock_26.5,HTTP complete-file sender,75382043510,220.124542042002,342.451790294,2.739614322,server sendfile elapsed; no client hash or fsync evidence,redacted_event_log

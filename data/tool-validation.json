@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-16",
+  "scope": "Local publication-tool validation with synthetic files; no new physical-headset throughput measurements.",
+  "folder_http_tests": {
+    "passed": 8,
+    "coverage": [
+      "directory and Unicode filenames",
+      "HTML escaping",
+      "HEAD and Range",
+      "ETag and If-Range",
+      "empty and sparse files above 4 GB",
+      "concurrent requests",
+      "read-only access",
+      "symlink, traversal, and special-file rejection"
+    ]
+  },
+  "single_file_http_tests": {
+    "passed": 5,
+    "coverage": [
+      "English page and random capability path",
+      "file and HEAD",
+      "valid and invalid Range requests",
+      "bounded uncached benchmark",
+      "result logging and malformed request handling"
+    ]
+  },
+  "desktop_browser_checks": {
+    "passed": 16,
+    "checks": [
+      "Finder folder drop type is accepted",
+      "The sharing process starts",
+      "The dropped folder becomes the share root",
+      "Links and QR code are generated",
+      "The real server returns a directory page",
+      "Downloaded range bytes match",
+      "Download events update desktop counters",
+      "Copy writes the correct link",
+      "The browser lists all fixture files and folders",
+      "Browser search filters the current folder",
+      "The compact layout hides secondary columns",
+      "English download actions fit the compact layout",
+      "Browser navigation enters a subfolder",
+      "Stopping sharing closes the HTTP service",
+      "The sharing process starts",
+      "Changing the root removes access to the previous folder"
+    ],
+    "network": "loopback only, OS-assigned temporary port"
+  },
+  "source_checks": {
+    "python_syntax": "passed for 10 Python sources",
+    "cli_help": "3 public CLI entry points loaded",
+    "native_mac_app": "built and ad-hoc signed",
+    "swift_download_example": "typechecked using host macOS SDK; no new headset deployment",
+    "c_probe": "host clang syntax and warnings check passed; no new device probe deployment"
+  },
+  "publication_checks": [
+    "15 CSV rates recomputed",
+    "stock event values agree with measurement rows",
+    "relative Markdown links resolve",
+    "all 10 X drafts fit standard 280-character limit",
+    "allowlisted source files scanned against private values"
+  ],
+  "ssh_harness_note": "Parameterized publication adaptation; SSH comparison modes were not rerun against a physical headset during packaging.",
+  "screenshots": "Synthetic Sample Library; loopback URL. Utility illustrations, not device-benchmark evidence."
+}

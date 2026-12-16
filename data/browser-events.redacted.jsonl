@@ -1,0 +1,6 @@
+{"event": "page", "peer": "VISION_PRO_THUNDERBOLT_IPV4", "time": "2026-12-15T01:41:57.241901+08:00"}
+{"event": "bench_sent", "peer": "VISION_PRO_THUNDERBOLT_IPV4", "bytes": 134217728, "server_seconds": 0.09223254199605435, "time": "2026-12-15T01:42:20.326368+08:00"}
+{"event": "browser_result", "peer": "VISION_PRO_THUNDERBOLT_IPV4", "reported": {"bytes": 134217728, "seconds": 0.11800000000000364, "MBps": 1137.4383728813207, "Mbps": 9099.506983050565}, "time": "2026-12-15T01:42:20.348722+08:00"}
+{"event": "page", "peer": "VISION_PRO_THUNDERBOLT_IPV4", "time": "2026-12-15T02:23:36.031514+08:00"}
+{"event": "file_sent", "peer": "VISION_PRO_THUNDERBOLT_IPV4", "bytes": 75382043510, "offset": 0, "server_seconds": 220.12454204200185, "time": "2026-12-15T02:27:17.467048+08:00"}
+{"event": "page", "peer": "VISION_PRO_THUNDERBOLT_IPV4", "time": "2026-12-15T02:34:14.091661+08:00"}

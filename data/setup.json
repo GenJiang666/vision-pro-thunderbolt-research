@@ -1,0 +1,55 @@
+{
+  "experiment_date": "2026-12-15",
+  "prepared_for_publication": "2026-12-16",
+  "accessory": {
+    "description": "original first-generation Apple Vision Pro Developer Strap",
+    "generation_clarification": "Not the second-generation Developer Strap; generation is owner-reported.",
+    "identification": "owner-reported",
+    "independent_accessory_identifier_recorded": false
+  },
+  "stock_device": {
+    "model": "RealityDevice14,1",
+    "visionOS": "26.5",
+    "build": "23O471",
+    "jailbreak_state": "reported stock by the owner; no SSH or root used in this test",
+    "developer_mode": "enabled; normal development service used to open Safari"
+  },
+  "ssh_device": {
+    "model": "RealityDevice14,1",
+    "visionOS": "1.0",
+    "build": "21N307",
+    "jailbreak_state": "already jailbroken before the investigation"
+  },
+  "mac_host": {
+    "model": "MacBookPro18,3",
+    "chip": "Apple M1 Pro",
+    "memory_bytes": 17179869184,
+    "os_queried_during_packaging": "macOS 27.2.1 / 26B131",
+    "metadata_collection_note": "Host hardware and OS queried on the packaging day, not captured separately for every original run."
+  },
+  "cable": {
+    "supports_observed_thunderbolt_link": true,
+    "exact_model_and_length_recorded": false
+  },
+  "link": {
+    "reported_speed_Gbps": 20,
+    "service": "Internet Protocol",
+    "mac_interface": "bridge0",
+    "active_mac_member": "en3",
+    "mtu": 1500,
+    "route_verification": "peer route resolved to bridge0 (session observation)"
+  },
+  "payload": {
+    "bytes": 75382043510,
+    "content_published": false,
+    "original_filename_published": false,
+    "sha256_match_in_ssh_experiment": true,
+    "digest_published": false
+  },
+  "provenance": {
+    "stock_http_events": "machine-readable events retained; peer IPv4 replaced with a role label",
+    "ssh_measurements": "transcribed from the recorded investigation; complete raw terminal transcript is not included",
+    "usb_480Mbps": "USB descriptor observation, not a file-copy result",
+    "native_app_screenshots": "synthetic demo UI, not physical-device benchmark evidence"
+  }
+}
