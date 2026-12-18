@@ -1,5 +1,7 @@
 # First-generation Apple Vision Pro Developer Strap: Thunderbolt IP case study
 
+**English** | [简体中文](README.zh-CN.md)
+
 **This experiment used the original, first-generation Apple Vision Pro Developer Strap, not the second-generation strap.** Accessory generation was identified by its owner. It exposed a working Thunderbolt IP link on a non-jailbroken M2 Vision Pro running visionOS 26.5. Safari received a 128 MiB test payload at approximately **9.10 Gbps** in one short network test.
 
 This repository documents the experiment and provides the tools to reproduce it. The connection was already available: no firmware modification, driver patch, or system-level unlock was applied.
@@ -70,7 +72,7 @@ See [the reproduction guide](docs/REPRODUCE.md) for route verification, larger t
 | [vision-netprobe.c](vision-netprobe.c) | Optional interface inspection and a bounded TCP test for an already-jailbroken device |
 | [visionOS download example](examples/WiredFileDownload.swift) | Public `URLSessionDownloadTask` integration for your own app |
 
-No media, device credentials, host keys, private application source, or prebuilt jailbreak components are included. Code and UI strings are in English. Some test filenames deliberately use Unicode to test filename handling.
+No media, device credentials, host keys, private application source, or prebuilt jailbreak components are included. Code and UI strings are in English. Documentation defaults to English, with Simplified Chinese available through the language links at the top of each page. Some test filenames deliberately use Unicode to test filename handling.
 
 ### Share a folder with any local browser
 
@@ -100,7 +102,7 @@ The screenshot uses a synthetic library and loopback URL. [Desktop browser](asse
 - [Redacted Thunderbolt output](data/stock-thunderbolt.redacted.txt) and [setup metadata](data/setup.json).
 - [App integration](docs/APP_INTEGRATION.md): local networking, discovery, and streaming downloads.
 - [Replication template](docs/REPLICATION_TEMPLATE.md).
-- [English X posts and thread](social/X_POSTS.md), [launch copy](social/LAUNCH_COPY.md), and [publishing notes](PUBLISHING.md).
+- [Publishing notes](PUBLISHING.md).
 
 ## Scope
 

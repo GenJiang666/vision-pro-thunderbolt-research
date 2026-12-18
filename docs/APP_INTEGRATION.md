@@ -1,5 +1,7 @@
 # Use the connection in your own visionOS app
 
+**English** | [简体中文](APP_INTEGRATION.zh-CN.md)
+
 The tested high-speed path is an ordinary IP network. A visionOS app can use `URLSession` or Network framework against an existing reachable endpoint; it does not need a Thunderbolt-specific data-transfer API or a jailbreak just to send HTTP over that path.
 
 ## Discover the correct server

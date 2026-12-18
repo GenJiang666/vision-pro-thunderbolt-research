@@ -1,5 +1,7 @@
 # Measurement methodology and evidence
 
+**English** | [简体中文](METHODOLOGY.zh-CN.md)
+
 ## Units
 
 - `MB/s` is decimal: bytes / seconds / 1,000,000.

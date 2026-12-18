@@ -1,5 +1,7 @@
 # Investigation notes
 
+**English** | [简体中文](RESEARCH.zh-CN.md)
+
 Experiments: **2026-12-15**. English publication package prepared: **2026-12-16**.
 
 ## 1. The original symptom

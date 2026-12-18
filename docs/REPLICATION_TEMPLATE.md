@@ -1,5 +1,7 @@
 # Replication report
 
+**English** | [简体中文](REPLICATION_TEMPLATE.zh-CN.md)
+
 ## Setup
 
 - Strap generation and how you identified it:

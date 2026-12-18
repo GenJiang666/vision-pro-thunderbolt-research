@@ -6,15 +6,17 @@ import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
 FILES = (
-    '.gitignore', 'README.md', 'LICENSE', 'PUBLISHING.md',
+    '.gitignore', 'README.md', 'README.zh-CN.md', 'LICENSE',
+    'PUBLISHING.md', 'PUBLISHING.zh-CN.md',
     'vision-stock-transfer.py', 'vision-upload.py', 'vision-netprobe.c', 'benchmark.py',
-    'lan-file-share/README.md', 'lan-file-share/build.py', 'lan-file-share/lan_share.py',
+    'lan-file-share/README.md', 'lan-file-share/README.zh-CN.md',
+    'lan-file-share/build.py', 'lan-file-share/lan_share.py',
     'lan-file-share/ShareModel.swift', 'lan-file-share/LANFileShareApp.swift',
     'lan-file-share/assets/share.css', 'lan-file-share/assets/share.js',
     'lan-file-share/tests/test_server.py', 'lan-file-share/tests/DesktopChecks.swift',
 )
 PATTERNS = ('docs/*.md', 'data/*.csv', 'data/*.json', 'data/*.jsonl', 'data/*.txt',
-            'social/*.md', 'social/*.json', 'assets/*.svg', 'assets/*.png',
+            'assets/*.svg', 'assets/*.png',
             'examples/*.swift', 'scripts/*.py', 'tests/*.py')
 
 

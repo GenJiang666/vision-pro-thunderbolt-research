@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check published rates, evidence consistency, Markdown links, and X draft lengths."""
+"""Check rates, evidence, bilingual documentation, links, and optional X drafts."""
 import csv
 import json
 import math
@@ -32,14 +32,24 @@ def main():
     assert file_sent['bytes'] == int(indexed['stock_http_full_file']['bytes'])
     assert math.isclose(file_sent['server_seconds'], float(indexed['stock_http_full_file']['seconds']))
     assert all(event['peer'] == 'VISION_PRO_THUNDERBOLT_IPV4' for event in events if 'peer' in event)
-    social = json.loads((ROOT/'social/x-posts.json').read_text())
+    social_path = ROOT/'social/x-posts.json'
+    social = json.loads(social_path.read_text(encoding='utf-8')) if social_path.exists() else {}
     for group, posts in social.items():
         for index, post in enumerate(posts):
             count = x_length(post)
             assert count <= 280, (group, index, count)
+    english_documents = [ROOT/'README.md', ROOT/'PUBLISHING.md', ROOT/'lan-file-share/README.md',
+                         *sorted(path for path in ROOT.glob('docs/*.md') if not path.name.endswith('.zh-CN.md'))]
+    chinese_documents = []
+    for document in english_documents:
+        chinese = document.with_name(document.stem+'.zh-CN.md')
+        assert chinese.is_file(), f'Missing Chinese translation: {chinese.relative_to(ROOT)}'
+        assert '**English** | [简体中文]('+chinese.name+')' in document.read_text(encoding='utf-8'), document
+        assert '[English]('+document.name+') | **简体中文**' in chinese.read_text(encoding='utf-8'), chinese
+        chinese_documents.append(chinese)
     broken = []
-    for document in [ROOT/'README.md', ROOT/'PUBLISHING.md', *ROOT.glob('docs/*.md'), *ROOT.glob('social/*.md'), ROOT/'lan-file-share/README.md']:
-        text = document.read_text()
+    for document in [*english_documents, *chinese_documents, *ROOT.glob('social/*.md')]:
+        text = document.read_text(encoding='utf-8')
         for link in re.findall(r'\[[^\]]*\]\(([^)]+)\)', text):
             if link.startswith(('https://', 'http://', '#', 'mailto:')):
                 continue
@@ -47,7 +57,9 @@ def main():
             if target and not (document.parent/target).exists():
                 broken.append((str(document.relative_to(ROOT)), link))
     assert not broken, broken
-    print(f'PASS: {len(rows)} rates, original/redacted event consistency, relative links, and all X draft lengths')
+    print(f'PASS: {len(rows)} rates, redacted event consistency, {len(english_documents)} English/Chinese document pairs, and relative links')
+    if not social:
+        print('No social drafts present; X draft length check skipped.')
     for group, posts in social.items():
         print(group+': '+', '.join(str(x_length(post)) for post in posts))
 

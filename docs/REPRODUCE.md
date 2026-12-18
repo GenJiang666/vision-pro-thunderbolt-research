@@ -1,5 +1,7 @@
 # Reproduce the workflow
 
+**English** | [简体中文](REPRODUCE.zh-CN.md)
+
 ## Stock Vision Pro: start here
 
 1. Connect your own Vision Pro and Developer Strap to the Mac using a cable capable of the required connection. Unlock the headset and complete ordinary accessory/trust prompts if shown.

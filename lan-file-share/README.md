@@ -1,5 +1,7 @@
 # LAN File Share
 
+**English** | [简体中文](README.zh-CN.md)
+
 A small native Mac window and a Python HTTP server for sharing an existing folder. Drop a folder into the window, then use a local browser to navigate its subfolders and download files. The file contents are read in place rather than imported or copied first.
 
 ## Run

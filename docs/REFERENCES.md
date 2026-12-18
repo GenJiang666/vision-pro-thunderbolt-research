@@ -1,5 +1,7 @@
 # Prior work and references
 
+**English** | [简体中文](REFERENCES.zh-CN.md)
+
 ## Original Developer Strap hardware observations
 
 Jeff Benjamin, **February 13, 2024**, [The Apple Vision Pro Developer Strap is Thunderbolt capable, not USB 2.0 only](https://9to5mac.com/2024/02/13/the-apple-vision-pro-thunderbolt-developer-strap-usb-2-0-external-drives-displayport-monitors/).
